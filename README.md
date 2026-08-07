@@ -2,9 +2,9 @@
 
 **AI/ML Engineer · Building agentic systems that turn domain complexity into reliable tools.**
 
-I ship AI that works outside the notebook — agricultural advisory grounded in local science, real-time fleet intelligence, and natural-language analytics over blockchain data. Every system is designed for cost, reliability, and the people who actually use it.
+I ship AI that works outside the notebook. I connect complex data to generative AI agents using vector databases and knowledge graphs. I manage the full machine learning lifecycle, writing backend logic with FastAPI and deploying secure, serverless microservices on AWS. Every system is designed for cost, reliability, and the people who actually use it.
 
-Open to full-time AI/ML roles — particularly at African tech companies and remote-first AI startups.
+Open to full-time AI/ML roles — particularly at remote-first AI startups.
 
 ---
 
